@@ -48,9 +48,9 @@ Nicht belegt: RST, A0, D0, D8, TX, RX, D3, D4, 5V (alle mit «nicht verbunden» 
 
 ## Layout (Entwurf, offen)
 
-`infoterm-v1-b.kicad_pcb`: Aussenmasse 71,12 x 63,5 mm, 4 Löcher M3, Antennenfreistellung (links neben dem D1 mini kein Kupfer) und Lage der Stecker J1, J2 aus Variante A, aber der D1 mini ist um 10,16 mm nach oben verschoben: Er liegt mittig, das USB Ende liegt auf der Mittelachse der Platine (weg von den Schrauben, offen: am echten Board prüfen). Variante A hat den D1 mini an anderer Stelle, nur die Aussenmasse ist gleich.
+`infoterm-v1-b.kicad_pcb`: Aussenmasse 71,12 x 63,5 mm, 4 Löcher M3, Antennenfreistellung (links neben dem D1 mini kein Kupfer) und Reihenabstand der Stecker J1, J2 aus Variante A, aber der D1 mini ist um 10,16 mm nach oben verschoben: Er liegt mittig, das USB Ende liegt auf der Mittelachse der Platine (weg von den Schrauben, offen: am echten Board prüfen). Mit Antenne links und USB rechts liegt von oben gesehen die Reihe TX bis 5V (J2) oben und die Reihe RST bis 3V3 (J1) unten (nach Foto des D1 mini vom 01.12.2026). Variante A hat den D1 mini an anderer Stelle, nur die Aussenmasse ist gleich.
 
-J3 (XH 8 polig) steht rechts hinter dem Board, um 90 Grad im Uhrzeigersinn gedreht (Pin 1 oben, Pin 8 unten), oberhalb der USB Achse, damit der USB Stecker frei bleibt (offen: Platz für den Stecker am echten Aufbau prüfen). JP1 (Lötbrücke) liegt oberhalb des D1 mini.
+J3 (XH 8 polig) steht rechts hinter dem Board, um 90 Grad im Uhrzeigersinn gedreht (Pin 1 oben, Pin 8 unten), oberhalb der USB Achse, damit der USB Stecker frei bleibt (offen: Platz für den Stecker am echten Aufbau prüfen). JP1 (Lötbrücke) liegt rechts neben J3 bei Pin 7 (3V3).
 
 Testpunkte (THT, 1,5 mm): TP1 SCK, TP2 MOSI, TP3 CS, TP4 DC, TP5 RST, TP6 BL, TP7 3V3, TP8 und TP9 GND, neben J3.
 
