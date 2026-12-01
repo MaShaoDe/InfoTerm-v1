@@ -5041,6 +5041,150 @@
 			)
 		)
 	)
+	(gr_text "T_CS"
+		(at 120.996 77.3 90)
+		(layer "F.SilkS")
+		(uuid "89c578aa-4279-4ac5-b544-6799be263f37")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "DC"
+		(at 123.536 77.3 90)
+		(layer "F.SilkS")
+		(uuid "671bbeef-427c-47fc-bdd6-457622b28775")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "BUZ"
+		(at 128.616 77.3 90)
+		(layer "F.SilkS")
+		(uuid "2f3f3c1d-071c-4747-9d4f-5bf4f986a565")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "GND"
+		(at 131.156 77.3 90)
+		(layer "F.SilkS")
+		(uuid "5ca12401-0956-480a-9618-0baffc26e2a7")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "5V"
+		(at 133.696 77.3 90)
+		(layer "F.SilkS")
+		(uuid "54aee7c7-175a-4dac-9fdc-3c90ea86ffd5")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify left)
+		)
+	)
+	(gr_text "RESET"
+		(at 115.916 108.2 90)
+		(layer "F.SilkS")
+		(uuid "c32c26e2-5465-49f0-acab-124e380a21fd")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "LED"
+		(at 120.996 108.2 90)
+		(layer "F.SilkS")
+		(uuid "d3872e67-94f6-4fe4-a103-205b4d410e24")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "SCK"
+		(at 123.536 108.2 90)
+		(layer "F.SilkS")
+		(uuid "f8a774bc-b00d-4faa-98b3-d9d6953b7747")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "SDO"
+		(at 126.076 108.2 90)
+		(layer "F.SilkS")
+		(uuid "b4920195-010c-47ab-9289-f85017af8ae9")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "SDI"
+		(at 128.616 108.2 90)
+		(layer "F.SilkS")
+		(uuid "f467072a-13ce-4e33-bfda-766576fd33a1")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "CS"
+		(at 131.156 108.2 90)
+		(layer "F.SilkS")
+		(uuid "05814fe5-4576-49f2-b1f5-c6a08dd3d4aa")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
+	(gr_text "3V3"
+		(at 133.696 108.2 90)
+		(layer "F.SilkS")
+		(uuid "d7c9e09e-e45c-42f6-bc7e-83d0fa7ccd90")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.15)
+			)
+			(justify right)
+		)
+	)
 	(gr_text "VCC"
 		(at 120.996 56.26 90)
 		(layer "F.SilkS")
