@@ -3,6 +3,10 @@
 
 # Changelog
 
+## Unveröffentlicht
+
+- Hardware Variante D1 mini mit Display ST7789 (2 Zoll, ohne Touch): `hardware/Variante_D1mini_ST7789.md` (Pinbelegung, Flags, offene Punkte). Treiber im Tischtest bestätigt, dedizierte Platine geplant.
+
 ## 0.1.0 (Vorschlag, offen: nicht kompiliert, nicht am Gerät getestet)
 
 - Erste neutrale Fassung, herausgelöst aus der Arbeitszeit Terminal Firmware 0.11.0.
