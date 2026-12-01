@@ -9,7 +9,7 @@ Höchstens 30 Zeilen. Immer überschreiben, nicht anhängen. Erledigtes streiche
 
 ## Offen
 - Hintergrundlicht (Variante B): gemessen 48,35 mA, fest an 3V3 über Lötbrücke JP1 (Marcel Sauder), kein Transistor. Summer (Variante A): Stromaufnahme und Lautstärke bei 3,3 V messen.
-- PCB Variante B: Test am Gerät, Passung D1 mini, XH Stecker und USB Stecker prüfen, Gehäuse. PCB Variante A: Beschriftung der D1 mini Pads in KiCad prüfen (Vorschlag), Gerber. Gemeinsame Platine für A und B: entschieden gegen (eine Platine pro Displaytyp).
+- PCB Variante B: Test am Gerät, Passung D1 mini, XH Stecker und USB Stecker prüfen, Gehäuse. PCB Variante A: Footprints aus Bibliothek aktualisiert (Marcel Sauder), Bahnen an J3 für die grösseren Pads angepasst (Vorschlag, DRC offen), Beschriftung der D1 mini Pads in KiCad prüfen, Gerber. Gemeinsame Platine für A und B: entschieden gegen (eine Platine pro Displaytyp).
 - Stromversorgung (Vorschlag: USB-C Buchse), Gehäuse, Fertiger und Stückzahl für beide Varianten.
 - Lizenztexte (GPL-3.0, CERN-OHL-P-2.0, CC-BY-4.0) unter `LICENSES/` fehlen noch.
 - Test der neutralen Firmware am Gerät: Kompilieren, Infoseite, Web Menü.
