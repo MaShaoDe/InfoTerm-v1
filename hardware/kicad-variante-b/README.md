@@ -40,9 +40,9 @@ Hardware: CERN-OHL-P-2.0.
 |---|---|---|
 | SCK | D5 | SCL (Pin 6) |
 | MOSI | D7 | SDA (Pin 5) |
-| TFT_CS | D6 | CS (Pin 2) |
+| CS | D6 | CS (Pin 2) |
 | DC | D2 | DC (Pin 3) |
-| TFT_RST | D1 | RST (Pin 4) |
+| RST | D1 | RST (Pin 4) |
 | +3V3 | 3V3 | VCC (Pin 7), über JP1 auch BL (Pin 1) |
 | GND | G | GND (Pin 8) |
 

@@ -109,7 +109,7 @@
 				)
 			)
 		)
-		(property "Value" "Testpunkt TFT_RST"
+		(property "Value" "Testpunkt RST"
 			(at 0 2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -185,7 +185,7 @@
 			(drill 0.7)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/TFT_RST")
+			(net "/RST")
 			(uuid "44dfc248-b8f3-4932-9e1f-9a87aca5714a")
 		)
 		(embedded_fonts no)
@@ -307,7 +307,7 @@
 				)
 			)
 		)
-		(property "Value" "Testpunkt TFT_CS"
+		(property "Value" "Testpunkt CS"
 			(at 0 2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -383,7 +383,7 @@
 			(drill 0.7)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/TFT_CS")
+			(net "/CS")
 			(uuid "ddd985dd-1070-4fe8-8518-d04fe6ce52f1")
 		)
 		(embedded_fonts no)
@@ -1385,7 +1385,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/TFT_CS")
+			(net "/CS")
 			(uuid "79caa59c-93d2-4b89-99f0-81959faa7320")
 		)
 		(pad "6" thru_hole circle
@@ -1950,7 +1950,7 @@
 			(drill 0.95)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/TFT_CS")
+			(net "/CS")
 			(uuid "4c66bcef-4d1c-4474-8c79-ad07a8fa9a33")
 		)
 		(pad "3" thru_hole oval
@@ -1968,7 +1968,7 @@
 			(drill 0.95)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/TFT_RST")
+			(net "/RST")
 			(uuid "78435f1e-f9ca-473f-a979-53a2525635dd")
 		)
 		(pad "5" thru_hole oval
@@ -2370,7 +2370,7 @@
 			(drill 1)
 			(layers "*.Cu" "*.Mask")
 			(remove_unused_layers no)
-			(net "/TFT_RST")
+			(net "/RST")
 			(uuid "fb225dfb-f835-45a6-8dcd-512dd5c7a717")
 		)
 		(pad "4" thru_hole circle
@@ -3118,7 +3118,7 @@
 		(end 126.076 98.5)
 		(width 0.3)
 		(layer "F.Cu")
-		(net "/TFT_CS")
+		(net "/CS")
 		(uuid "9b25c942-48ac-49eb-95c2-377c088b6c85")
 	)
 	(segment
@@ -3126,7 +3126,7 @@
 		(end 144 58)
 		(width 0.3)
 		(layer "F.Cu")
-		(net "/TFT_CS")
+		(net "/CS")
 		(uuid "dc3fef32-beea-41aa-9bf4-9ceb12fa7f32")
 	)
 	(segment
@@ -3134,7 +3134,7 @@
 		(end 161 58)
 		(width 0.3)
 		(layer "F.Cu")
-		(net "/TFT_CS")
+		(net "/CS")
 		(uuid "e43a2c3e-9678-41ef-8809-277acb0191af")
 	)
 	(via
@@ -3152,7 +3152,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/TFT_CS")
+		(net "/CS")
 		(uuid "93141e0c-a860-4856-91be-f5ee8e99c3cb")
 	)
 	(via
@@ -3170,7 +3170,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/TFT_CS")
+		(net "/CS")
 		(uuid "ea77cfe7-f4cb-41e0-8e79-d9adc48b9bdb")
 	)
 	(segment
@@ -3178,7 +3178,7 @@
 		(end 154 98.5)
 		(width 0.3)
 		(layer "B.Cu")
-		(net "/TFT_CS")
+		(net "/CS")
 		(uuid "82ffbae1-aebb-48f3-bfd1-b000bae18bd6")
 	)
 	(segment
@@ -3186,7 +3186,7 @@
 		(end 144 98.5)
 		(width 0.3)
 		(layer "B.Cu")
-		(net "/TFT_CS")
+		(net "/CS")
 		(uuid "e674c392-60f5-4d13-8892-9373e4671c27")
 	)
 	(segment
@@ -3396,7 +3396,7 @@
 		(end 120.996 63)
 		(width 0.3)
 		(layer "F.Cu")
-		(net "/TFT_RST")
+		(net "/RST")
 		(uuid "6c933f47-26f5-49b5-a929-c16b1e9c2cf0")
 	)
 	(via
@@ -3414,7 +3414,7 @@
 			(back no)
 		)
 		(filling no)
-		(net "/TFT_RST")
+		(net "/RST")
 		(uuid "74e85a8a-32d2-40c3-a770-27fe5ba6e745")
 	)
 	(segment
@@ -3422,7 +3422,7 @@
 		(end 161 63)
 		(width 0.3)
 		(layer "B.Cu")
-		(net "/TFT_RST")
+		(net "/RST")
 		(uuid "d1cd2b99-437f-4430-9cd5-7fbf5827b982")
 	)
 	(segment
