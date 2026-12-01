@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-only
-// Copyright (C) 2026 FerienBSD aka Marcel Sauder
+// Copyright (C) 2026 Marcel Sauder aka FerienBSD
 //
 // Einstellungen des InfoTerm. Zwei Dateien im Geraet (LittleFS):
 //   /config.txt   ohne Geheimnisse (im Repository, Ordner data/)

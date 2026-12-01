@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-only
-// Copyright (C) 2026 FerienBSD aka Marcel Sauder
+// Copyright (C) 2026 Marcel Sauder aka FerienBSD
 //
 // InfoTerm v1, Prototyp: Eingabe von ID und PIN am Touch Display, sonst nichts.
 // Schritt 1: ID eintippen (genau 4 Stellen), OK.

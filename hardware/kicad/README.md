@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
-<!-- Copyright (C) 2026 FerienBSD aka Marcel Sauder -->
+<!-- Copyright (C) 2026 Marcel Sauder aka FerienBSD -->
 
 # InfoTerm v1: Schaltplan (KiCad)
 

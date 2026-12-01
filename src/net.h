@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-only
-// Copyright (C) 2026 FerienBSD aka Marcel Sauder
+// Copyright (C) 2026 Marcel Sauder aka FerienBSD
 //
 // WLAN (bis zu 3 Netze, der Reihe nach). Zugaenge: siehe settings.h (/secrets.txt).
 // Das Passwort wird nie ausgegeben. Kein Server, keine Zeit, kein HTTPS im Prototyp.

@@ -1,5 +1,5 @@
 // SPDX-License-Identifier: GPL-3.0-only
-// Copyright (C) 2026 FerienBSD aka Marcel Sauder
+// Copyright (C) 2026 Marcel Sauder aka FerienBSD
 //
 // Web Menue zum Einstellen des Geraets. Aufbau nach dem
 // Web Menue der Bandampel (Reiter, WLAN Suche, Passwortfelder "leer = unveraendert",
@@ -116,7 +116,7 @@ static void webRoot() {
   h += F("<small><a href=/touch.cal>Touch Kalibrierung herunterladen</a>. Speichere die Datei als <b>data/touch.cal</b> im Ordner der "
          "Firmware, dann bleibt die Kalibrierung beim Aufspielen der Dateien erhalten.</small></div>"
          "<div class=card><h2>Lizenz</h2>");
-  h += kv("Firmware", "GPL-3.0-only") + kv("Urheber", "FerienBSD aka Marcel Sauder");
+  h += kv("Firmware", "GPL-3.0-only") + kv("Urheber", "Marcel Sauder aka FerienBSD");
   h += F("</div></section>");
 
   h += F("</form></main><div class=bar><button type=submit form=f class=b>Speichern und neu starten</button></div>"
