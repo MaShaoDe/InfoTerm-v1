@@ -12,7 +12,7 @@ Hardware: CERN-OHL-P-2.0.
 - Pro Displaytyp eine eigene, schlanke Platine mit gleichem Baukasten (Aussenmasse, Lage D1 mini).
 - Board 1 ist Variante B mit D1 mini (ESP8266), ohne USB-C Buchse: Strom über die USB Buchse des D1 mini.
 - Gleiche Aussenmasse und gleiche Lage des D1 mini wie Variante A (71,12 x 63,5 mm, Antenne ohne Kupfer, 4 Löcher M3), damit alle Boards in dasselbe Gehäuse passen. Offen: Passt das für Board 1?
-- Display über Kabel mit JST XH Stecker 8 polig. Bei Displays mit 7 Pins bleibt der Kontakt BL unbestückt.
+- Display über Kabel mit JST XH Stecker 8 polig. Stecker und Kabel immer 8 polig. Bei Displays mit 7 Pins wird der überzählige Draht am Displayende abgeschnitten und isoliert (Lötbrücke JP1 dann offen, sonst führt der freie Draht 3,3 V).
 - Hintergrundlicht fest an 3V3 über Lötbrücke, nicht dimmbar, kein Transistor.
 - Nur Leerplatinen, selbst gelötet, Muster 5 oder 10 Stück (offen).
 
