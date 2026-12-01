@@ -55,7 +55,7 @@
 		(capping no)
 		(filling no)
 		(pcbplotparams
-			(layerselection 0x00000000_00000000_55555555_5755f5ff)
+			(layerselection 0x00000000_00000000_55555555_575555ff)
 			(plot_on_all_layers_selection 0x00000000_00000000_00000000_00000000)
 			(disableapertmacros no)
 			(usegerberextensions no)
@@ -86,9 +86,9 @@
 			(subtractmaskfromsilk no)
 			(outputformat 1)
 			(mirror no)
-			(drillshape 1)
+			(drillshape 0)
 			(scaleselection 1)
-			(outputdirectory "")
+			(outputdirectory "Gerber_InfoTerm_v1/")
 		)
 	)
 	(footprint "TestPoint:TestPoint_THTPad_D1.5mm_Drill0.7mm"
@@ -6268,7 +6268,7 @@
 			)
 		)
 	)
-	(gr_text "«Term 1»"
+	(gr_text "«InfoTerm v1»"
 		(at 129.756 66.96 0)
 		(layer "F.SilkS")
 		(uuid "71f39a9b-6755-4a0f-8d77-216a929f97b5")
