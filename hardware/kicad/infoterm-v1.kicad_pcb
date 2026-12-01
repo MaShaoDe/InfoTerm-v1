@@ -5640,8 +5640,8 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "(c) FerienBSD aka Marcel Sauder"
-		(at 124.756 110.36 0)
+	(gr_text "© 2026 FerienBSD aka Marcel Sauder"
+		(at 127.256 110.36 0)
 		(layer "B.SilkS")
 		(uuid "db082b9d-71ac-48da-883e-44bf41b9dc00")
 		(effects
