@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
-<!-- Copyright (C) 2026 FerienBSD aka Marcel Sauder -->
+<!-- Copyright (C) 2026 Marcel Sauder aka FerienBSD -->
 
 # InfoTerm v1
 
@@ -35,4 +35,4 @@ pio device monitor -b 115200 -p /dev/cu.usbserial-A5069RR4
 
 ## Lizenz
 
-Firmware GPL-3.0-only, Hardware CERN-OHL-P-2.0, Dokumentation CC-BY-4.0. Copyright FerienBSD aka Marcel Sauder. Die Lizenztexte unter `LICENSES/` fehlen noch (offen).
+Firmware GPL-3.0-only, Hardware CERN-OHL-P-2.0, Dokumentation CC-BY-4.0. Copyright Marcel Sauder aka FerienBSD. Die Lizenztexte unter `LICENSES/` fehlen noch (offen).

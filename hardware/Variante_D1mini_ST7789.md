@@ -1,5 +1,5 @@
 <!-- SPDX-License-Identifier: CC-BY-4.0 -->
-<!-- Copyright (C) 2026 FerienBSD aka Marcel Sauder -->
+<!-- Copyright (C) 2026 Marcel Sauder aka FerienBSD -->
 
 # Hardware Variante: D1 mini mit Display ST7789 (2 Zoll, ohne Touch)
 
