@@ -6933,24 +6933,6 @@
 		(uuid "69770360-5535-4f69-9663-d33291980e53")
 	)
 	(via
-		(at 150.206 73.68)
-		(size 0.8)
-		(drill 0.4)
-		(layers "F.Cu" "B.Cu")
-		(capping no)
-		(covering
-			(front no)
-			(back no)
-		)
-		(plugging
-			(front no)
-			(back no)
-		)
-		(filling no)
-		(net "/+3V3")
-		(uuid "bbfec1ca-6c89-4e40-bc88-3c14e6b95785")
-	)
-	(via
 		(at 123.536 63.52)
 		(size 0.8)
 		(drill 0.4)
