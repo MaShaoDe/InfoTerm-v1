@@ -40,7 +40,7 @@ Nicht belegt: RST, A0, D0, D8, TX, RX, D3, D4, 5V (alle mit «nicht verbunden» 
 
 ## Offen
 
-- Reihenfolge J3 Pin 1 bis 8 (Vorschlag, nach Aussage Marcel Sauder BL ist Pin 8 und beim 7P Modul identisch ohne BL): GND, VCC, SCL, SDA, RST, DC, CS, BL. Am Modul bestätigen (offen).
+- Reihenfolge J3 Pin 1 bis 8 = Reihenfolge am Modul von links nach rechts (Aussage Marcel Sauder, 01.12.2026, «TS» als CS gelesen, offen): BL, CS, DC, RST, SDA, SCL, VCC, GND. Das 7P Modul ist gleich belegt ohne BL (getestet).
 - Hintergrundlicht: gemessen 48,35 mA (Marcel Sauder, 01.12.2026), Leiterbahn für BL und 3V3 mit 0,5 mm planen.
 - Layout, DRC, Gerber Dateien, Gehäuse: nicht begonnen.
 - Schaltplan in KiCad öffnen, ERC ausführen.
