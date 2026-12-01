@@ -52,6 +52,8 @@ Nicht belegt: RST, A0, D0, D8, TX, RX, D3, D4, 5V (alle mit «nicht verbunden» 
 
 J3 (XH 8 polig) steht rechts hinter dem Board, um 90 Grad im Uhrzeigersinn gedreht (Pin 1 oben, Pin 8 unten), oberhalb der USB Achse, damit der USB Stecker frei bleibt (offen: Platz für den Stecker am echten Aufbau prüfen). JP1 (Lötbrücke) liegt oben links von J3 nahe Pin 1 (BL).
 
+Silkscreen wie bei Variante A: Pin Namen des D1 mini innen neben den Pads (nicht auf den Pads), «D1 mini ESP8266» mit durchgestrichenem «ESP32», Hinweise USB, Antenna und no copper, J1, J2 und «J3 Display»; Rückseite «Solder side».
+
 Testpunkte (THT, 1,5 mm), beschriftet mit «TP» und Netzname neben dem Pad (kein Kupfer unter der Beschriftung): TP1 SCK, TP2 MOSI, TP3 CS, TP4 DC, TP5 RST, TP6 3V3, TP7 und TP8 GND. DC und RST liegen oberhalb des D1 mini, SCK, MOSI, CS und 3V3 unten rechts. BL hat keinen Testpunkt (messbar an J3 Pin 1 oder JP1).
 
 2 Lagen, GND Fläche auf beiden Lagen, Leiterbahn 0,3 mm (3V3 und BL 0,5 mm), Via 0,8 / 0,4 mm.
