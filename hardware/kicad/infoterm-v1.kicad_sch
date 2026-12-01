@@ -1,6 +1,6 @@
 (kicad_sch (version 20231120) (generator "eeschema") (generator_version "8.0")
 (uuid 0817bd26-7906-436e-8654-f3de2f7048f2) (paper "A4")
-(title_block (title "InfoTerm v1") (date "2026-11-24") (rev "0.2") (company "FerienBSD aka Marcel Sauder")
+(title_block (title "InfoTerm v1") (date "2026-12-02") (rev "0.3") (company "Marcel Sauder aka FerienBSD")
 (comment 1 "SPDX-License-Identifier: CERN-OHL-P-2.0") (comment 2 "Vorschlag, ERC ohne Fehler (24.11.2026)"))
 (lib_symbols
 (symbol "InfoTerm:USBC_Power" (pin_names (offset 1.016)) (exclude_from_sim no) (in_bom yes) (on_board yes)
