@@ -3,7 +3,7 @@
 
 # InfoTerm v1 Variante B (Anzeige): Schaltplan und Layout Board 1
 
-Stand 01.12.2026. Schaltung nach `hardware/Variante_D1mini_ST7789.md` (Tischtest bestätigt, 01.12.2026). Schaltplan und Platine wurden in KiCad geöffnet und geprüft. Nicht am Gerät getestet, keine Fertigungsdaten (Gerber) erzeugt.
+Stand 01.12.2026. Schaltung nach `hardware/Variante_D1mini_ST7789.md` (Tischtest bestätigt, 01.12.2026). Schaltplan und Platine wurden in KiCad geöffnet und geprüft. Nicht am Gerät getestet. Fertigungsdaten (Gerber) in `gerber/`, Rev 0.1, am 01.12.2026 bei JLCPCB bestellt (5 Stück).
 
 Hardware: CERN-OHL-P-2.0.
 
@@ -64,6 +64,6 @@ J3 Pin 1 bis 8 entspricht der Reihenfolge am Modul von links nach rechts, mit Bl
 - Ausdruck 1:1 (Massstab 100 %) mit aufgelegtem D1 mini und XH Stecker: Reihenabstand, Platz für den USB Stecker neben J3, Passung im Gehäuse.
 - J3 Pin Reihenfolge am Modul bestätigen.
 - Test am Gerät (Aufbau, Anzeige, Hintergrundlicht).
-- Gehäuse: nicht begonnen. Gerber Dateien, Fertiger und Stückzahl: offen.
+- Gehäuse: nicht begonnen.
 - Variante A (`hardware/kicad/`): Reihenlage des D1 mini mit dem Foto vergleichen, möglicherweise vertauscht (nicht geprüft).
 - Symbolbibliothek «InfoTerm» in KiCad einbinden, um die ERC Warnungen zu beseitigen (Vorschlag).
