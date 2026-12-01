@@ -13,7 +13,7 @@
 		(rev "0.1")
 		(company "FerienBSD aka Marcel Sauder")
 		(comment 1 "SPDX-License-Identifier: CERN-OHL-P-2.0")
-		(comment 2 "Layout Entwurf, nicht in KiCad geprueft (kein DRC)")
+		(comment 2 "DRC 01.12.2026: 0 Fehler, 2 Warnungen (Kreuz ueber ESP32 gewollt). Nicht am Geraet getestet.")
 	)
 	(layers
 		(0 "F.Cu" signal)
@@ -109,7 +109,7 @@
 				)
 			)
 		)
-		(property "Value" "SCK"
+		(property "Value" "Testpunkt TFT_RST"
 			(at 0 2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -208,7 +208,7 @@
 				)
 			)
 		)
-		(property "Value" "SCK"
+		(property "Value" "Testpunkt +3V3"
 			(at 0 2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -307,7 +307,7 @@
 				)
 			)
 		)
-		(property "Value" "SCK"
+		(property "Value" "Testpunkt TFT_CS"
 			(at 0 2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -514,7 +514,7 @@
 				)
 			)
 		)
-		(property "Value" "SCK"
+		(property "Value" "Testpunkt SCK"
 			(at 0 2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -721,7 +721,7 @@
 				)
 			)
 		)
-		(property "Value" "SCK"
+		(property "Value" "Testpunkt MOSI"
 			(at 0 2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1036,7 +1036,7 @@
 				)
 			)
 		)
-		(property "Value" "SCK"
+		(property "Value" "Testpunkt GND"
 			(at 0 2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1445,7 +1445,7 @@
 				)
 			)
 		)
-		(property "Value" "SCK"
+		(property "Value" "Testpunkt DC"
 			(at 0 2 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -1544,7 +1544,7 @@
 				)
 			)
 		)
-		(property "Value" "Loetbruecke Hintergrundlicht"
+		(property "Value" "Lötbrücke Hintergrundlicht (offen = aus)"
 			(at 0 1.9 0)
 			(layer "F.Fab")
 			(hide yes)
@@ -2038,7 +2038,7 @@
 				)
 			)
 		)
-		(property "Value" "SCK"
+		(property "Value" "Testpunkt GND"
 			(at 0 2 0)
 			(layer "F.Fab")
 			(hide yes)
