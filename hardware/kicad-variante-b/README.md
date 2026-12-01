@@ -11,6 +11,8 @@ Hardware: CERN-OHL-P-2.0.
 
 - Pro Displaytyp eine eigene, schlanke Platine mit gleichem Baukasten (Aussenmasse, Lage D1 mini).
 - Board 1 ist Variante B mit D1 mini (ESP8266), ohne USB-C Buchse: Strom über die USB Buchse des D1 mini.
+- Gleiche Aussenmasse und gleiche Lage des D1 mini wie Variante A (71,12 x 63,5 mm, Antenne ohne Kupfer, 4 Löcher M3), damit alle Boards in dasselbe Gehäuse passen. Offen: Passt das für Board 1?
+- Display über Kabel mit JST XH Stecker 8 polig. Bei Displays mit 7 Pins bleibt der Kontakt BL unbestückt.
 - Hintergrundlicht fest an 3V3 über Lötbrücke, nicht dimmbar, kein Transistor.
 - Nur Leerplatinen, selbst gelötet, Muster 5 oder 10 Stück (offen).
 
@@ -19,7 +21,7 @@ Hardware: CERN-OHL-P-2.0.
 | Ref | Teil | Footprint (Vorschlag) |
 |---|---|---|
 | J1, J2 | Buchsenleiste 1x8, 2,54 mm, für D1 mini (Reihenabstand am Board messen, offen) | PinSocket_1x08 |
-| J3 | Buchsenleiste 1x8 für das Display | PinSocket_1x08 |
+| J3 | JST XH 8 polig, 2,5 mm Raster, senkrecht (B8B-XH-A), Kabel zum Display | JST_XH_B8B-XH-A_1x08_P2.50mm_Vertical |
 | JP1 | Lötbrücke 3V3 nach BL | SolderJumper-2 |
 
 ## Netze
