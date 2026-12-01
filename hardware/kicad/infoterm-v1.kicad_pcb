@@ -6339,7 +6339,7 @@
 			(justify mirror)
 		)
 	)
-	(gr_text "Term 1"
+	(gr_text "InfoTerm v1"
 		(at 123.756 67.36 0)
 		(layer "B.SilkS")
 		(uuid "920b2d36-cd26-442d-8667-f1d13707fe88")
