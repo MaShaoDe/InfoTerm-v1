@@ -5,6 +5,7 @@
 
 ## Unveröffentlicht
 
+- Alternative ESP32-C3 im D1 mini Format auf Board Variante A: `hardware/Alternative_ESP32-C3.md` (Vorschlag zur Pinzuordnung, nicht getestet).
 - Hardware Variante D1 mini mit Display ST7789 (2 Zoll, ohne Touch): `hardware/Variante_D1mini_ST7789.md` (Pinbelegung, Flags, offene Punkte). Treiber im Tischtest bestätigt, dedizierte Platine geplant.
 
 ## 0.1.0 (Vorschlag, offen: nicht kompiliert, nicht am Gerät getestet)
